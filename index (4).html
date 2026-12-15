@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing · Le Kam Estudio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--iv:#FDFCF8;--ol:#766A33;--go:#A8873A;--ink:#2A2920;--mut:#6B695B;--line:#DDD8C4;--sage:#979D84;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--iv);color:var(--ink);font:400 15px/1.65 var(--sans)}
+body::before{content:"";position:fixed;left:clamp(14px,5vw,88px);top:0;bottom:0;width:1px;background:var(--ol);opacity:.55}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:22px 24px 22px clamp(30px,9vw,140px);border-bottom:1px solid var(--ol)}
+.logo{font:italic 400 22px var(--serif);color:var(--ol)}
+#lab{font-size:13px;color:var(--mut)}
+#bar{height:3px;background:var(--line)}#bar i{display:block;height:100%;width:0;background:var(--go);transition:width .6s ease}
+main{max-width:900px;padding:48px 24px 100px clamp(30px,9vw,140px)}
+main.wide{max-width:1240px}
+h1{font:300 clamp(38px,6vw,56px)/1.1 var(--serif);color:var(--ol);margin:0 0 32px;letter-spacing:.02em}
+h2{font:400 26px var(--serif);color:var(--ol);margin:0}
+.lead{color:var(--mut);max-width:60ch}
+.step{animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.q{margin:0 0 34px;max-width:640px}
+.ql{display:block;font-weight:500;margin-bottom:4px}
+.h{margin:0 0 10px;font-size:13px;color:var(--mut)}
+input[type=text],input[type=email],input[type=tel],input[type=password],input[type=date],textarea,select{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-bottom:1px solid var(--ol);padding:12px 14px;border-radius:0;transition:border-color .25s,box-shadow .25s}
+textarea{resize:vertical;line-height:1.6}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--go);box-shadow:0 0 0 3px rgba(168,135,58,.18)}
+.sc{margin:0 0 18px}
+.lab{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.dots{display:flex;justify-content:space-between;padding:0 6px}
+input[type=radio],input[type=checkbox]{appearance:none;width:22px;height:22px;border:1.5px solid var(--ol);border-radius:50%;margin:0;cursor:pointer;flex:none;transition:background .2s,box-shadow .2s}
+input[type=checkbox]{border-radius:3px}
+input[type=radio]:checked,input[type=checkbox]:checked{background:var(--ol);box-shadow:inset 0 0 0 4px var(--iv)}
+input[type=radio]:focus-visible,input[type=checkbox]:focus-visible,button:focus-visible{outline:2px solid var(--go);outline-offset:3px}
+.rad{display:flex;gap:14px;align-items:center;padding:7px 0;cursor:pointer}
+.er{color:#9A3B2E;font-size:13px;margin:6px 0 0}
+.nav{display:flex;gap:14px;margin-top:44px}
+button{font:500 14px var(--sans);letter-spacing:.04em;padding:14px 30px;border:1px solid var(--ol);background:var(--ol);color:var(--iv);cursor:pointer;transition:background .25s,color .25s}
+button:hover{background:var(--go);border-color:var(--go)}
+button.ghost{background:transparent;color:var(--ol)}button.ghost:hover{background:var(--ol);color:var(--iv)}
+button.sm{padding:8px 16px;font-size:13px}button.del{background:transparent;color:#9A3B2E;border-color:#9A3B2E}
+.welcome{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,64px);align-items:end}
+.vt{writing-mode:vertical-rl;transform:rotate(180deg);font:300 clamp(64px,13vw,132px)/1 var(--serif);letter-spacing:.06em;color:var(--ol);margin:0}
+.welcome p{max-width:46ch;color:var(--mut)}
+.welcome .sig{font:italic 300 30px/1.15 var(--serif);color:var(--ol);margin:0 0 28px}
+.sum{border-top:1px solid var(--line);padding:22px 0}
+.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.ans{margin:0 0 14px;max-width:640px}.ans b{display:block;font-weight:500;font-size:13px;color:var(--mut)}.ans span{white-space:pre-wrap}
+.consent{display:flex;gap:14px;align-items:flex-start;margin:28px 0 0;max-width:640px}
+.tb{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:0 0 18px}
+.tb .full{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:500;color:var(--mut);padding:10px;border-bottom:1px solid var(--ol)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.r{cursor:pointer}tr.r:hover{background:#F6F3E6}
+td select{padding:6px 8px}
+dialog{border:1px solid var(--ol);background:var(--iv);width:min(780px,94vw);max-height:90vh;padding:30px;color:var(--ink)}
+dialog::backdrop{background:rgba(42,41,32,.45)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.g2 label{font-size:13px;color:var(--mut)}
+.ok{text-align:left;max-width:560px}
+@media(max-width:640px){.welcome{grid-template-columns:1fr}.vt{writing-mode:horizontal-tb;transform:none}.tb,.g2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><span class="logo">le kam estudio</span><span id="lab"></span></header>
+<div id="bar"><i></i></div>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+/* ===== CONFIGURACIÓN: pega aquí los datos de tu proyecto Supabase (Settings > API) ===== */
+const SB_URL='https://TU-PROYECTO.supabase.co', SB_KEY='TU_ANON_KEY';
+/* ======================================================================================= */
+const sb=SB_URL.includes('TU-PROYECTO')?null:supabase.createClient(SB_URL,SB_KEY);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const PAIRS=[['Serio','Divertido'],['Clásico','Moderno'],['Minimalista','Complejo'],['Femenino','Masculino'],['Abstracto','Literal'],['Accesible','Lujoso'],['Atrevido','Delicado'],['Artístico','Funcional']];
+const SERV=['Branding','Branding & Papelería','Branding & Packaging','Branding & Social Media'];
+const PERF=['Soy emprendedor/a','Trabajador/a independiente','Somos un negocio pequeño','Somos una empresa grande','Organización sin fines de lucro'];
+const ESTADOS=['Nuevo','En revisión','Completado'];
+// campo: [id, pregunta, tipo, obligatorio, ayuda, opciones]
+const S=[
+{t:'Identidad de marca',f:[
+ ['negocio','Nombre del negocio','text',1],
+ ['escala','¿Cómo describirías la identidad de tu marca?','scale',0,'Marca dónde crees que se encuentra tu marca entre los dos adjetivos de cada línea.'],
+ ['producto','¿Qué producto o servicio ofreces a tus clientes?','area',0,'Nombre, eslogan, descripción.'],
+ ['detalles','¿Puedes darnos más detalles sobre tu producto o servicio?','area'],
+ ['competencia','¿Quién es tu competencia y qué factores hacen que tu marca sea diferente?','area']]},
+{t:'Información del cliente y marca',f:[
+ ['nombre','¿Cuál es tu nombre completo?','text',1],
+ ['email','Correo electrónico','email',1],
+ ['telefono','Teléfono','tel',1],
+ ['perfil','¿Qué te describe?','radio',0,'Marca la opción que mejor te describe como marca.',PERF],
+ ['web','¿Cuál es el link de tu página web o usuario de Instagram?','text'],
+ ['marca_eslogan','¿Cuál es el nombre de tu marca y el eslogan (si corresponde)?','area'],
+ ['origen_nombre','¿Cuál es el origen o significado del nombre de tu marca?','area'],
+ ['vision_general','Danos una visión general de tu marca','area',0,'¿Por qué empezaste tu marca? ¿Cómo empezó? ¿Cuánto tiempo lleva funcionando? ¿De qué país eres? ¿En qué rubro se desempeña?'],
+ ['vision_futuro','¿Cómo te visualizas como marca de aquí a 1, 3 y 5 años?','area']]},
+{t:'Detalles del proyecto',f:[
+ ['servicio','¿Qué servicio quieres adquirir?','radio',1,'',SERV],
+ ['elementos','¿Qué elementos necesitas?','area',0,'Especifica los elementos de papelería o packaging que requieres.'],
+ ['expectativas','¿Cuáles son tus expectativas con este proyecto?','area'],
+ ['problema','¿Qué problema de negocio deseas resolver con tu marca?','area']]},
+{t:'Audiencia',f:[
+ ['clientes','¿Cuáles son tus clientes objetivos?','area',0,'País, edad, género (si son ambos, especifícalo), nivel de ingresos, características demográficas y medios en los que se desenvuelven.'],
+ ['funcion','¿Qué función tendría tu producto o servicio en la vida de tu cliente ideal?','area'],
+ ['necesidades','¿Qué necesidades o problemas de tu cliente resuelve tu marca?','area'],
+ ['valor','¿Cuál es el valor añadido que ofrece a su vida?','area'],
+ ['razon','¿Por qué tu cliente debería adquirir tu producto o servicio?','area']]}
+];
+const showF=f=>f[0]!=='elementos'||/Papelería|Packaging/.test(A.servicio||'');
+
+/* ---------- utilidades de respuestas ---------- */
+function flat(a,secs=S){const o=[];secs.forEach(s=>s.f.forEach(([id,l,t])=>{
+ if(t==='scale')o.push([l,PAIRS.map(p=>{const v=(a.escala||{})[p.join('/')];return `${p[0]} / ${p[1]}: ${v?v+' de 5':'—'}`}).join('\n')]);
+ else if(a[id]&&(id!=='elementos'||/Papelería|Packaging/.test(a.servicio||'')))o.push([l,a[id]])}));return o}
+const fecha=d=>new Date(d).toLocaleString('es-EC',{dateStyle:'medium',timeStyle:'short'});
+
+/* ---------- formulario del cliente ---------- */
+let A={escala:{}},step=0;
+const welcome=`<section class="step welcome"><h1 class="vt" aria-label="Briefing">BRIEFING</h1><div>
+<p class="sig">le kam estudio<br>boutique creativo</p>
+<p>En esta primera fase nos concentraremos en conocer tu marca a profundidad. Este cuestionario está enfocado en el autoconocimiento: para diseñar una marca que te ayude a alcanzar tus objetivos, necesitamos recopilar información sobre tu negocio.</p>
+<p>Tómate tu tiempo para pensar en los factores que le dan personalidad a tu marca y que te diferencian de tu competencia. Son cuatro secciones y una confirmación final.</p>
+<div class="nav"><button data-go="1">Comenzar mi briefing</button></div></div></section>`;
+
+function fld([id,l,t,req,h,o]){let c='';
+ if(t==='scale')c=PAIRS.map(([a,b],i)=>`<div class="sc"><div class="lab"><span>${a}</span><span>${b}</span></div><div class="dots">${[1,2,3,4,5].map(n=>`<input type="radio" name="e${i}" value="${n}" aria-label="${a} / ${b}: ${n} de 5" ${A.escala[a+'/'+b]==n?'checked':''}>`).join('')}</div></div>`).join('');
+ else if(t==='radio')c=o.map(x=>`<label class="rad"><input type="radio" name="${id}" value="${esc(x)}" ${A[id]===x?'checked':''}>${esc(x)}</label>`).join('');
+ else if(t==='area')c=`<textarea id="${id}" name="${id}" rows="4">${esc(A[id])}</textarea>`;
+ else c=`<input id="${id}" name="${id}" type="${t}" value="${esc(A[id])}">`;
+ const head=(t==='radio'||t==='scale')?`<div class="ql">${l}</div>`:`<label class="ql" for="${id}">${l}${req?' *':''}</label>`;
+ return `<div class="q" data-id="${id}">${head}${h?`<p class="h">${h}</p>`:''}${c}<p class="er" hidden></p></div>`}
+
+function draw(){const app=$('#app');app.className='';
+ $('#bar i').style.width=(step/5*100)+'%';
+ $('#lab').textContent=step?`Sección ${step} de 5`:'';
+ if(step===0)app.innerHTML=welcome;
+ else if(step<5){const s=S[step-1];
+  app.innerHTML=`<section class="step"><h1>${s.t}</h1>${s.f.filter(showF).map(fld).join('')}<div class="nav"><button class="ghost" data-go="${step-1}">Volver</button><button data-next>Continuar</button></div></section>`}
+ else app.innerHTML=`<section class="step"><h1>Confirmación</h1><p class="lead">Revisa tus respuestas. Puedes volver a cualquier sección para editarlas antes de enviar.</p>
+  ${S.map((s,i)=>`<div class="sum"><div class="sh"><h2>${s.t}</h2><button class="ghost sm" data-go="${i+1}">Editar</button></div>${flat(A,[s]).map(([l,v])=>`<p class="ans"><b>${esc(l)}</b><span>${esc(v)}</span></p>`).join('')||'<p class="ans">Sin respuestas.</p>'}</div>`).join('')}
+  <label class="consent"><input type="checkbox" id="ok"><span>Acepto el tratamiento de mis datos personales por parte de Le Kam Estudio para fines de contacto y desarrollo de este proyecto.</span></label>
+  <p class="er" id="eok" hidden>Para enviar tu briefing, acepta el tratamiento de datos personales.</p>
+  <div class="nav"><button class="ghost" data-go="4">Volver</button><button data-send>Enviar mi briefing</button></div></section>`;
+ window.scrollTo(0,0)}
+
+function valid(){let ok=true;
+ document.querySelectorAll('.q').forEach(q=>{const id=q.dataset.id,f=S[step-1].f.find(x=>x[0]===id),e=q.querySelector('.er');
+  let bad=f[3]&&!String(A[id]||'').trim();e.textContent='Completa este campo para continuar.';
+  if(!bad&&id==='email'&&!/^\S+@\S+\.\S+$/.test(A.email)){bad=true;e.textContent='Escribe un correo válido.'}
+  e.hidden=!bad;if(bad&&ok){ok=false;q.scrollIntoView({behavior:'smooth',block:'center'})}});return ok}
+
+async function send(){
+ if(!$('#ok').checked){$('#eok').hidden=false;return}
+ const b=$('[data-send]');
+ if(!sb){alert('Falta configurar Supabase: edita SB_URL y SB_KEY al inicio del archivo.');return}
+ b.disabled=true;b.textContent='Enviando…';
+ const cid=crypto.randomUUID();
+ let r=await sb.from('clientes').insert({id:cid,nombre_completo:A.nombre,email:A.email,telefono:A.telefono,marca:A.negocio});
+ if(!r.error)r=await sb.from('briefings').insert({cliente_id:cid,servicio:A.servicio,respuestas:A,acepta_datos:true});
+ if(r.error){b.disabled=false;b.textContent='Enviar mi briefing';alert('No pudimos enviar tu briefing. Revisa tu conexión e inténtalo de nuevo.');return}
+ $('#bar i').style.width='100%';$('#lab').textContent='';
+ $('#app').innerHTML=`<section class="step ok"><h1>Gracias, ${esc(A.nombre.split(' ')[0])}.</h1><p class="lead">Recibimos el briefing de ${esc(A.negocio)}. Lo revisaremos con calma y te escribiremos a ${esc(A.email)} para contarte los próximos pasos.</p></section>`;
+ A={escala:{}};window.scrollTo(0,0)}
+
+document.addEventListener('input',e=>{const t=e.target;if(!t.name||admin_on())return;
+ if(/^e\d$/.test(t.name)){A.escala[PAIRS[+t.name[1]].join('/')]=+t.value}
+ else{A[t.name]=t.value;if(t.name==='servicio'){const keep=window.scrollY;draw();window.scrollTo(0,keep)}}});
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t||admin_on())return;
+ if(t.dataset.go!==undefined){step=+t.dataset.go;draw()}
+ else if('next' in t.dataset){if(valid()){step++;draw()}}
+ else if('send' in t.dataset)send()});
+
+/* ---------- panel administrativo (#admin) ---------- */
+const admin_on=()=>location.hash==='#admin';
+let R=[];
+async function adminInit(){const app=$('#app');app.className='wide';$('#lab').textContent='Panel administrativo';$('#bar i').style.width='0';
+ if(!sb){app.innerHTML='<h1>Panel</h1><p class="lead">Configura SB_URL y SB_KEY al inicio del archivo para conectar Supabase.</p>';return}
+ const {data}=await sb.auth.getSession();data.session?load():login()}
+function login(){$('#app').innerHTML=`<section class="step"><h1>Acceso privado</h1><div class="q"><label class="ql" for="ae">Correo</label><input id="ae" type="email" autocomplete="username"></div><div class="q"><label class="ql" for="ap">Contraseña</label><input id="ap" type="password" autocomplete="current-password"><p class="er" id="ale" hidden>Correo o contraseña incorrectos.</p></div><button id="ain">Entrar</button></section>`;
+ $('#ain').onclick=async()=>{const {error}=await sb.auth.signInWithPassword({email:$('#ae').value,password:$('#ap').value});error?$('#ale').hidden=false:load()}}
+async function load(){const {data,error}=await sb.from('briefings').select('*, clientes(*)').order('created_at',{ascending:false});
+ if(error){$('#app').innerHTML=`<p class="er">No se pudieron cargar los briefings: ${esc(error.message)}</p>`;return}
+ R=data;$('#app').innerHTML=`<h1>Briefings recibidos</h1>
+ <div class="tb"><input id="q" type="text" placeholder="Buscar por nombre o marca" aria-label="Buscar"><select id="fs" aria-label="Servicio"><option value="">Todos los servicios</option>${SERV.map(s=>`<option>${esc(s)}</option>`).join('')}</select><input id="fa" type="date" aria-label="Desde"><input id="fb" type="date" aria-label="Hasta">
+ <div class="full"><button class="ghost sm" id="csv">Descargar datos (CSV)</button><button class="ghost sm" id="out">Cerrar sesión</button><span id="cnt" class="h" style="align-self:center;margin:0"></span></div></div>
+ <div class="tw"><table><thead><tr><th>Marca</th><th>Cliente</th><th>Servicio</th><th>Enviado</th><th>Estado</th></tr></thead><tbody id="tb"></tbody></table></div>`;
+ ['q','fs','fa','fb'].forEach(i=>$('#'+i).oninput=rows);$('#csv').onclick=csv;
+ $('#out').onclick=async()=>{await sb.auth.signOut();login()};rows()}
+const fl=()=>{const q=$('#q').value.toLowerCase(),s=$('#fs').value,a=$('#fa').value,b=$('#fb').value;
+ return R.filter(r=>{const c=r.clientes||{},d=r.created_at.slice(0,10);return(!q||`${c.nombre_completo} ${c.marca}`.toLowerCase().includes(q))&&(!s||r.servicio===s)&&(!a||d>=a)&&(!b||d<=b)})};
+function rows(){const L=fl();$('#cnt').textContent=`${L.length} de ${R.length}`;
+ $('#tb').innerHTML=L.map(r=>{const c=r.clientes||{};return `<tr class="r" data-id="${r.id}"><td><b>${esc(c.marca)}</b></td><td>${esc(c.nombre_completo)}<br><span class="h">${esc(c.email)}</span></td><td>${esc(r.servicio)}</td><td>${fecha(r.created_at)}</td><td><select data-st="${r.id}" aria-label="Estado">${ESTADOS.map(s=>`<option ${s===r.estado?'selected':''}>${s}</option>`).join('')}</select></td></tr>`}).join('')||'<tr><td colspan="5">No hay briefings con esos filtros.</td></tr>'}
+document.addEventListener('change',async e=>{const id=e.target.dataset.st;if(!id)return;
+ const {error}=await sb.from('briefings').update({estado:e.target.value}).eq('id',id);
+ if(error){alert('No se pudo cambiar el estado.');return}R.find(r=>r.id===id).estado=e.target.value});
+document.addEventListener('click',e=>{const tr=e.target.closest('tr.r');if(tr&&!e.target.closest('select'))openD(tr.dataset.id)});
+
+function openD(id){const r=R.find(x=>x.id===id),c=r.clientes||{},d=$('#dlg');
+ d.innerHTML=`<h2>${esc(c.marca)}</h2><p class="h">Enviado el ${fecha(r.created_at)}</p>
+ <div class="g2"><label>Nombre completo<input id="dn" type="text" value="${esc(c.nombre_completo)}"></label><label>Marca<input id="dm" type="text" value="${esc(c.marca)}"></label><label>Correo<input id="de" type="email" value="${esc(c.email)}"></label><label>Teléfono<input id="dt" type="tel" value="${esc(c.telefono)}"></label>
+ <label>Estado<select id="ds">${ESTADOS.map(s=>`<option ${s===r.estado?'selected':''}>${s}</option>`).join('')}</select></label></div>
+ <label class="h">Notas internas<textarea id="dx" rows="3">${esc(r.notas_admin)}</textarea></label>
+ <div class="nav" style="margin:18px 0 26px"><button class="sm" id="dsv">Guardar cambios</button><button class="ghost sm" id="dpdf">Exportar PDF</button><button class="del sm" id="ddl">Eliminar</button><button class="ghost sm" id="dcl">Cerrar</button></div>
+ ${flat(r.respuestas).map(([l,v])=>`<p class="ans"><b>${esc(l)}</b><span>${esc(v)}</span></p>`).join('')}`;
+ d.showModal();$('#dcl').onclick=()=>d.close();
+ $('#dsv').onclick=async()=>{const a=await sb.from('clientes').update({nombre_completo:$('#dn').value,marca:$('#dm').value,email:$('#de').value,telefono:$('#dt').value}).eq('id',c.id);
+  const b=await sb.from('briefings').update({estado:$('#ds').value,notas_admin:$('#dx').value}).eq('id',r.id);
+  if(a.error||b.error){alert('No se pudieron guardar los cambios.');return}d.close();load()};
+ $('#ddl').onclick=async()=>{if(!confirm(`¿Eliminar el briefing de ${c.marca}? Esta acción no se puede deshacer.`))return;
+  const {error}=await sb.from('clientes').delete().eq('id',c.id);if(error){alert('No se pudo eliminar.');return}d.close();load()};
+ $('#dpdf').onclick=()=>pdf(r)}
+
+function pdf(r){const c=r.clientes||{},{jsPDF}=window.jspdf,d=new jsPDF();let y=20;
+ const w=(t,b,s)=>{d.setFont('helvetica',b?'bold':'normal');d.setFontSize(s||10);d.splitTextToSize(String(t||'—'),180).forEach(x=>{if(y>280){d.addPage();y=20}d.text(x,15,y);y+=(s||10)*.5+1.2})};
+ w('Le Kam Estudio · Briefing',1,18);y+=3;
+ [['Marca',c.marca],['Nombre',c.nombre_completo],['Correo',c.email],['Teléfono',c.telefono],['Servicio',r.servicio],['Estado',r.estado],['Enviado',fecha(r.created_at)],['Notas internas',r.notas_admin]].forEach(([l,v])=>w(`${l}: ${v||'—'}`));
+ y+=4;flat(r.respuestas).forEach(([l,v])=>{w(l,1,10);w(v);y+=2});
+ d.save(`briefing-${(c.marca||'cliente').replace(/\W+/g,'-')}.pdf`)}
+
+function csv(){const keys=S.flatMap(s=>s.f.filter(f=>f[2]!=='scale').map(f=>f[0])),q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
+ const head=['id','marca','nombre','correo','telefono','servicio','estado','enviado','notas_admin',...keys,...PAIRS.map(p=>p.join('/'))];
+ const body=fl().map(r=>{const c=r.clientes||{},a=r.respuestas||{};return [r.id,c.marca,c.nombre_completo,c.email,c.telefono,r.servicio,r.estado,r.created_at,r.notas_admin,...keys.map(k=>a[k]),...PAIRS.map(p=>(a.escala||{})[p.join('/')])].map(q).join(',')});
+ const u=URL.createObjectURL(new Blob(['\ufeff'+[head.map(q).join(','),...body].join('\n')],{type:'text/csv;charset=utf-8'}));
+ Object.assign(document.createElement('a'),{href:u,download:'briefings.csv'}).click();URL.revokeObjectURL(u)}
+
+function route(){admin_on()?adminInit():draw()}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
